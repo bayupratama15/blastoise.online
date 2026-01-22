@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>$BLASTOISE - Ethereum Launch</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="images/logo.png" />
+
+    <!-- Meta Tags for SEO & Social Sharing -->
+    <meta
+      name="description"
+      content="$BLASTOISE - The most powerful turtle on Ethereum. Join the wave!"
+    />
+    <meta
+      name="keywords"
+      content="Blastoise, Ethereum, ERC20, Meme Token, Uniswap, DeFi, Crypto"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://blastoise.org/" />
+    <meta property="og:title" content="$BLASTOISE - Pump It To The Moon" />
+    <meta
+      property="og:description"
+      content="The most powerful turtle on Ethereum. No taxes, LP burned. Join the wave!"
+    />
+    <meta property="og:image" content="images/card1.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://x.com/blastoise_gg" />
+    <meta property="twitter:title" content="$BLASTOISE - Pump It To The Moon" />
+    <meta
+      property="twitter:description"
+      content="The most powerful turtle on Ethereum. No taxes, LP burned. Join the wave!"
+    />
+    <meta property="twitter:image" content="images/card1.jpg" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="meme-animations.css" />
+    <link rel="stylesheet" href="socials.css" />
+    <link rel="stylesheet" href="loader.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+      <div class="loader-content">
+        <img src="images/logo.png" alt="Blastoise Logo" class="loader-logo" />
+        <div class="loader-spinner"></div>
+        <h2 class="glitch" data-text="LOADING...">LOADING...</h2>
+      </div>
+    </div>
+
+    <!-- Marquee Section -->
+    <div class="marquee-container">
+      <div class="marquee-content">
+        $BLASTOISE • PUMP IT • TO THE MOON • $BLASTOISE • PUMP IT • TO THE MOON
+        • $BLASTOISE • PUMP IT • TO THE MOON • $BLASTOISE • PUMP IT • TO THE
+        MOON •
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+      <div
+        class="hero-bg"
+        style="background-image: url(&quot;images/banner1.jpg&quot;)"
+      ></div>
+      <div class="hero-content">
+        <h1
+          class="main-title animate__animated animate__bounceInDown glitch"
+          data-text="BLASTOISE"
+        >
+          BLASTOISE
+        </h1>
+        <a
+          href="#"
+          class="pumpfun-btn animate__animated animate__pulse animate__infinite shake-on-hover"
+          >Buy on Uniswap</a
+        >
+      </div>
+
+      <!-- Contract Address Box -->
+      <div
+        class="ca-box animate__animated animate__fadeInUp"
+        style="animation-delay: 0.5s"
+      >
+        <span class="ca-label">CA :</span>
+        <span id="ca-text" class="ca-text"
+          >0x0000000000000000000000000000000000000000</span
+        >
+        <button class="copy-btn" onclick="copyCA()">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path
+              d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Floating Socials -->
+    <div class="floating-socials">
+      <a
+        href="https://x.com/blastoise_gg"
+        target="_blank"
+        class="social-icon twitter"
+        title="Twitter / X"
+      >
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+          />
+        </svg>
+      </a>
+      <a href="#" target="_blank" class="social-icon telegram" title="Telegram">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"
+          />
+        </svg>
+      </a>
+      <a
+        href="#"
+        target="_blank"
+        class="social-icon etherscan"
+        title="Etherscan"
+      >
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M6.25 4h11.5c1.243 0 2.25 1.007 2.25 2.25v11.5c0 1.243-1.007 2.25-2.25 2.25H6.25C5.007 20 4 18.993 4 17.75V6.25C4 5.007 5.007 4 6.25 4zm5.5 3.5v2h-2v2h2v2h-2v2h2v2h2v-2h2v-2h-2v-2h2v-2h-2v-2h-2z"
+          />
+        </svg>
+      </a>
+      <a href="#" target="_blank" class="social-icon uniswap" title="Uniswap">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"
+          />
+        </svg>
+      </a>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section">
+      <div
+        class="about-bg"
+        style="background-image: url(&quot;images/banner2.jpg&quot;)"
+      ></div>
+
+      <div class="container">
+        <div class="pokedex-card animate__animated animate__fadeInRight">
+          <h2 class="section-title glitch" data-text="BLASTOISE">BLASTOISE</h2>
+          <p class="pokedex-desc">
+            Blastoise represents steady strength and solid protection. With
+            precise attacks and powerful defense, Blastoise moves calmly yet is
+            always ready to deliver impact when needed. It's a perfect fit for
+            communities that value security, calculated decisions, and
+            consistent power in the midst of volatility.
+          </p>
+
+          <div class="pokedex-stats">
+            <div class="stat-row">
+              <strong>Species:</strong> Shellfish Pokémon
+            </div>
+            <div class="stat-row"><strong>Type:</strong> Water</div>
+            <div class="stat-row"><strong>Height:</strong> 1.6 m</div>
+            <div class="stat-row"><strong>Weight:</strong> 85.5 kg</div>
+            <div class="stat-row">
+              <strong>Abilities:</strong> High-pressure water cannons, durable
+              defense, strategic precision
+            </div>
+            <div class="stat-row">
+              <strong>Behavior:</strong> Calm, protective, calculated
+            </div>
+            <div class="stat-row">
+              <strong>Habitat:</strong> Lakes, coastal areas, freshwater
+              reservoirs
+            </div>
+          </div>
+        </div>
+
+        <!-- Tokenomics HUD -->
+        <div
+          class="tokenomics-hud animate__animated animate__fadeInUp"
+          style="animation-delay: 0.3s"
+        >
+          <div class="hud-item">
+            <span class="hud-label">TOTAL SUPPLY</span>
+            <span class="hud-value">1,000,000,000</span>
+          </div>
+          <div class="hud-divider"></div>
+          <div class="hud-item">
+            <span class="hud-label">TAXES</span>
+            <span class="hud-value" style="color: #00ff00">0% / 0%</span>
+          </div>
+          <div class="hud-divider"></div>
+          <div class="hud-item">
+            <span class="hud-label">LIQUIDITY</span>
+            <span class="hud-value" style="color: #ff4757">BURNED 🔥</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="cards-section">
+      <div
+        class="cards-bg"
+        style="background-image: url(&quot;images/banner3.jpg&quot;)"
+      ></div>
+
+      <!-- Bubbles Animation Container -->
+      <div class="bubbles">
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+        <div class="bubble"></div>
+      </div>
+
+      <div class="container">
+        <h2
+          class="section-title center-text animate__animated animate__fadeInUp"
+        >
+          Pick Your<br />BLASTOISE
+        </h2>
+
+        <div class="cards-grid">
+          <div
+            class="card-item animate__animated animate__fadeInUp"
+            style="animation-delay: 0.1s"
+          >
+            <img src="images/card1.png" alt="Blastoise Card 1" />
+          </div>
+          <div
+            class="card-item animate__animated animate__fadeInUp"
+            style="animation-delay: 0.2s"
+          >
+            <img src="images/card2.png" alt="Blastoise Card 2" />
+          </div>
+          <div
+            class="card-item animate__animated animate__fadeInUp"
+            style="animation-delay: 0.3s"
+          >
+            <img src="images/card3.png" alt="Blastoise Card 3" />
+          </div>
+          <div
+            class="card-item animate__animated animate__fadeInUp"
+            style="animation-delay: 0.4s"
+          >
+            <img src="images/card4.png" alt="Blastoise Card 4" />
+          </div>
+          <div
+            class="card-item animate__animated animate__fadeInUp"
+            style="animation-delay: 0.5s"
+          >
+            <img src="images/card5.png" alt="Blastoise Card 5" />
+          </div>
+          <div
+            class="card-item animate__animated animate__fadeInUp"
+            style="animation-delay: 0.6s"
+          >
+            <img src="images/card6.png" alt="Blastoise Card 6" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Blastoise Token. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
