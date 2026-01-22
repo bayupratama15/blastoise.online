@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 
 /*
-    $BLASTOISE - The most powerful turtle on Ethereum.
+    $BLASTOISE - The legendary Water-type Pokémon on Ethereum.
     
     Website: https://www.blastoise.online/
     Twitter: https://x.com/BlastoiseERC

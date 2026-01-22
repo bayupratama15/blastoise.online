@@ -1,2 +1,11 @@
 # zip 
 *.zip
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+createWallet.js
+package-lock.json
+package.json
